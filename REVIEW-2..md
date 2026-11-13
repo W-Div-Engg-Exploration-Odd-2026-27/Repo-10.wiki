@@ -1,1 +1,33 @@
-Welcome to the Repo-10 wiki!
+##2D SKETECHS
+<img width="982" height="1337" alt="WhatsApp Image 2026-11-13 at 11 04 19 PM" src="https://github.com/user-attachments/assets/c603aa13-f2bb-4fc1-a4ee-bd9eaf94c8f5" />
+<img width="925" height="1372" alt="WhatsApp Image 2026-11-13 at 11 05 38 PM" src="https://github.com/user-attachments/assets/f5cbb002-407b-468c-839d-1d68b906f9af" />
+<img width="1080" height="1490" alt="WhatsApp Image 2026-11-13 at 11 05 42 PM" src="https://github.com/user-attachments/assets/b49bf67f-ce31-462e-90ae-973d40d7a353" />
+<img width="1024" height="1471" alt="WhatsApp Image 2026-11-13 at 11 06 01 PM" src="https://github.com/user-attachments/assets/2bc4253a-018b-4e16-8d3d-89d216e66ce1" />
+<img width="874" height="1530" alt="WhatsApp Image 2026-11-13 at 11 06 13 PM" src="https://github.com/user-attachments/assets/db1e9a75-acda-4417-8d2c-453c1d42e298" />
+<img width="1600" height="1597" alt="WhatsApp Image 2026-11-13 at 11 06 26 PM" src="https://github.com/user-attachments/assets/3052a265-e16d-4082-b971-3b59937d8bea" />
+<img width="1600" height="1186" alt="WhatsApp Image 2026-11-13 at 11 06 37 PM" src="https://github.com/user-attachments/assets/c51fc2b2-d15f-48ef-9438-10755ea474c9" />
+
+
+###3D SKETCHS
+<img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 17 47 PM" src="https://github.com/user-attachments/assets/19f6268e-8714-4508-8c87-1e4d3562e24d" />
+<img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 18 53 PM" src="https://github.com/user-attachments/assets/c70d189d-425d-4ff4-8d48-e4074913616f" />
+<img width="1600" height="767" alt="WhatsApp Image 2026-11-13 at 11 20 40 PM" src="https://github.com/user-attachments/assets/d7bf62ef-2016-472c-b378-48a67d545874" />
+<img width="1600" height="764" alt="WhatsApp Image 2026-11-13 at 11 21 14 PM" src="https://github.com/user-attachments/assets/c9ae2b42-1a88-4c4f-b2b3-b5b6522a8c06" />
+<img width="1600" height="768" alt="WhatsApp Image 2026-11-13 at 11 22 38 PM" src="https://github.com/user-attachments/assets/915d3dac-1c14-4299-9185-79f8abd5e8c8" />
+<img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 24 18 PM" src="https://github.com/user-attachments/assets/29af2552-0dc3-48ed-a595-9f91e952b7d3" />
+<img width="1600" height="764" alt="WhatsApp Image 2026-11-13 at 11 25 46 PM" src="https://github.com/user-attachments/assets/704c7da4-105f-412f-9a4c-26afa32b9cdd" />
+<img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 26 18 PM" src="https://github.com/user-attachments/assets/9c4cd315-c756-4d20-b0ac-6137db56fc27" />
+<img width="1600" height="764" alt="WhatsApp Image 2026-11-13 at 11 26 32 PM" src="https://github.com/user-attachments/assets/5fa40722-10c8-4410-8b1f-c70d5014c41e" />
+<img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 26 45 PM" src="https://github.com/user-attachments/assets/bcea3482-6398-4567-af6c-8d9e65a84dbe" />
+<img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 26 58 PM" src="https://github.com/user-attachments/assets/3666a121-5c93-4fb6-be40-055c58ef44ac" />
+<img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 27 47 PM" src="https://github.com/user-attachments/assets/4c17ef25-5366-4247-81f7-c0a13e2a38d2" />
+<img width="1600" height="767" alt="WhatsApp Image 2026-11-13 at 11 27 58 PM" src="https://github.com/user-attachments/assets/d424c71c-6aa0-4ce8-b092-2cc4b431c341" />
+
+
+
+
+
+
+
+
+
