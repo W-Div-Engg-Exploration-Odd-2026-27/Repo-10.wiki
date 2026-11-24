@@ -1,4 +1,5 @@
-##2D SKETECHS
+## 2D Sheets
+
 <img width="982" height="1337" alt="WhatsApp Image 2026-11-13 at 11 04 19 PM" src="https://github.com/user-attachments/assets/c603aa13-f2bb-4fc1-a4ee-bd9eaf94c8f5" />
 <img width="925" height="1372" alt="WhatsApp Image 2026-11-13 at 11 05 38 PM" src="https://github.com/user-attachments/assets/f5cbb002-407b-468c-839d-1d68b906f9af" />
 <img width="1080" height="1490" alt="WhatsApp Image 2026-11-13 at 11 05 42 PM" src="https://github.com/user-attachments/assets/b49bf67f-ce31-462e-90ae-973d40d7a353" />
@@ -8,7 +9,7 @@
 <img width="1600" height="1186" alt="WhatsApp Image 2026-11-13 at 11 06 37 PM" src="https://github.com/user-attachments/assets/c51fc2b2-d15f-48ef-9438-10755ea474c9" />
 
 
-###3D SKETCHS
+## 3D MODEL SHEETS 
 <img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 17 47 PM" src="https://github.com/user-attachments/assets/19f6268e-8714-4508-8c87-1e4d3562e24d" />
 <img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 18 53 PM" src="https://github.com/user-attachments/assets/c70d189d-425d-4ff4-8d48-e4074913616f" />
 <img width="1600" height="767" alt="WhatsApp Image 2026-11-13 at 11 20 40 PM" src="https://github.com/user-attachments/assets/d7bf62ef-2016-472c-b378-48a67d545874" />
@@ -22,12 +23,41 @@
 <img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 26 58 PM" src="https://github.com/user-attachments/assets/3666a121-5c93-4fb6-be40-055c58ef44ac" />
 <img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 27 47 PM" src="https://github.com/user-attachments/assets/4c17ef25-5366-4247-81f7-c0a13e2a38d2" />
 <img width="1600" height="767" alt="WhatsApp Image 2026-11-13 at 11 27 58 PM" src="https://github.com/user-attachments/assets/d424c71c-6aa0-4ce8-b092-2cc4b431c341" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-24 at 2 16 04 PM" src="https://github.com/user-attachments/assets/e9a2256c-4daf-4845-9e72-91f0fe977436" />
 
 
 
 
+## FLOW CHART
+```mermaid
+%%{init: {"flowchart": {"curve": "linear", "nodeSpacing": 70, "rankSpacing": 45}, "themeVariables": {"edgeLabelBackground": "#ffffff"}}}%%
+flowchart TD
+    A([Start]) --> B[Initialize ESP32, camera, sensor]
+    B --> C[Start the feeder motor]
+    C --> D[/Feed the grains to funnel/]
+    D --> E[Grains move on the conveyor belt]
+    E --> F{Camera detects the shape & colour?}
+    F -- Yes --> G[/ESP32 receives the camera signal/]
+    F -- No --> D
+    G --> H[ESP32 identifies the grain type]
+    H --> I{Type 1?}
+    I -- Yes --> J[Servo rotates to Bin 1]
+    I -- No --> K{Type 2?}
+    K -- Yes --> L[Servo rotates to Bin 2]
+    K -- No --> M{Type 3?}
+    M -- Yes --> N[Servo rotates to Bin 3]
+    M -- No --> O[Servo rotates to Bin 4]
+    J --> P[Grain collected to bin]
+    L --> P
+    N --> P
+    O --> P
+    P --> Q{More grain?}
+    Q -- No --> R([Stop])
+    Q -- Yes --> D
+```
 
+## CIRCUIT DAIGRAM
 
-
+<img width="788" height="604" alt="WhatsApp Image 2026-11-24 at 2 19 30 PM" src="https://github.com/user-attachments/assets/55789a61-b6c9-4ae5-a7e9-d3314ab57382" />
 
 
