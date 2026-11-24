@@ -22,8 +22,10 @@
 <img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 26 45 PM" src="https://github.com/user-attachments/assets/bcea3482-6398-4567-af6c-8d9e65a84dbe" />
 <img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 26 58 PM" src="https://github.com/user-attachments/assets/3666a121-5c93-4fb6-be40-055c58ef44ac" />
 <img width="1600" height="765" alt="WhatsApp Image 2026-11-13 at 11 27 47 PM" src="https://github.com/user-attachments/assets/4c17ef25-5366-4247-81f7-c0a13e2a38d2" />
-<img width="1600" height="767" alt="WhatsApp Image 2026-11-13 at 11 27 58 PM" src="https://github.com/user-attachments/assets/d424c71c-6aa0-4ce8-b092-2cc4b431c341" />
-<img width="1600" height="900" alt="WhatsApp Image 2026-11-24 at 2 16 04 PM" src="https://github.com/user-attachments/assets/e9a2256c-4daf-4845-9e72-91f0fe977436" />
+<img width="1600" height="872" alt="WhatsApp Image 2026-11-24 at 4 12 34 PM" src="https://github.com/user-attachments/assets/5a64904b-faf4-4c3e-875a-e818dd5a7d74" />
+<img width="1572" height="824" alt="WhatsApp Image 2026-11-24 at 4 19 13 PM" src="https://github.com/user-attachments/assets/386e2cb0-0ba6-423d-bd58-9c91ecc04c12" />
+
+<img width="760" height="415" alt="WhatsApp Image 2026-11-24 at 4 16 09 PM" src="https://github.com/user-attachments/assets/72059757-d4a0-4b6e-82eb-23b629072f6b" />
 
 
 
