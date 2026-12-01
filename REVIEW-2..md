@@ -7,6 +7,7 @@
 <img width="874" height="1530" alt="WhatsApp Image 2026-11-13 at 11 06 13 PM" src="https://github.com/user-attachments/assets/db1e9a75-acda-4417-8d2c-453c1d42e298" />
 <img width="1600" height="1597" alt="WhatsApp Image 2026-11-13 at 11 06 26 PM" src="https://github.com/user-attachments/assets/3052a265-e16d-4082-b971-3b59937d8bea" />
 <img width="1600" height="1186" alt="WhatsApp Image 2026-11-13 at 11 06 37 PM" src="https://github.com/user-attachments/assets/c51fc2b2-d15f-48ef-9438-10755ea474c9" />
+<img width="1040" height="1600" alt="image" src="https://github.com/user-attachments/assets/2a71e58e-efad-4c14-91ab-c8c8e84e84dc" />
 
 
 ## 3D MODEL SHEETS 
